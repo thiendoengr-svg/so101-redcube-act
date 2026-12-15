@@ -1,0 +1,18 @@
+[project]
+name = "so101-redcube"
+version = "0.1.0"
+description = "SO-101 red-cube pick-and-place: teleop demos -> Isaac Lab Mimic image data -> ACT (LeRobot)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+# Isaac Sim / Isaac Lab / LeRobot are installed separately (see README); they are not pip-pinned here.
+dependencies = ["h5py", "numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["so101_redcube"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+datasets/
+outputs/
+logs/
+*.hdf5
+.superpowers/
+assets/robot/*.usd
+!assets/robot/.gitkeep
+*.egg-info/
+tests/private_strings.txt
